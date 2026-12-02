@@ -3,8 +3,8 @@ class Bump < Formula
 
   desc "Terminal dashboard for Homebrew, npm, and standalone tool updates"
   homepage "https://github.com/UreMySunshine/bump"
-  url "https://github.com/UreMySunshine/bump/releases/download/v0.1.5/bump-0.1.5.tar.gz"
-  sha256 "9a6a2d97b8ca0966935b2635b3d6b65f3c18929df942d03ac153828b30ac5eb9"
+  url "https://github.com/UreMySunshine/bump/releases/download/v0.1.6/bump-0.1.6.tar.gz"
+  sha256 "aeee8ccde89c46320ae7c97eb630c285abaccd054eaf718959b4fb7b072744c5"
   license "MIT"
 
   depends_on "python@3.14"
