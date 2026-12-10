@@ -7,7 +7,7 @@ class Bump < Formula
   sha256 "aeee8ccde89c46320ae7c97eb630c285abaccd054eaf718959b4fb7b072744c5"
   license "MIT"
 
-  depends_on "python@3.14"
+  depends_on "python3"
 
   resource "linkify-it-py" do
     url "https://files.pythonhosted.org/packages/13/d4/1152d1c7ab42d8b908be64fd200ddc870dc9d4925e951198702084aa1a7d/linkify_it_py-2.2.0-py3-none-any.whl"
@@ -55,7 +55,7 @@ class Bump < Formula
   end
 
   def install
-    venv = virtualenv_create(libexec, "python3.14")
+    venv = virtualenv_create(libexec, Formula["python3"].opt_bin/"python3")
     venv.pip_install resources
     inreplace "bump", "#!/usr/bin/env -S uv run --script", "#!#{libexec}/bin/python"
     libexec.install "bump"
