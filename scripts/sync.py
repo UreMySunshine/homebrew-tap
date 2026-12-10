@@ -54,11 +54,11 @@ def main():
   sha256 "{checksum}"
   license "MIT"
 
-  depends_on "python@3.14"
+  depends_on "python3"
 
 {chr(10).join(blocks)}
   def install
-    venv = virtualenv_create(libexec, "python3.14")
+    venv = virtualenv_create(libexec, Formula["python3"].opt_bin/"python3")
     venv.pip_install resources
     inreplace "bump", "#!/usr/bin/env -S uv run --script", "#!#{{libexec}}/bin/python"
     libexec.install "bump"
